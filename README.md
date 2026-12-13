@@ -24,7 +24,7 @@ The official listing URL has not been supplied. Set `playStoreUrl` in `assets/si
 
 ## Legal pages
 
-Privacy and Terms are marked as unpublished drafts and intentionally contain no policy or agreement language.
+The Privacy and Terms pages contain the supplied WayClear policies, effective 13 December 2026.
 
 ## Identity and media
 
